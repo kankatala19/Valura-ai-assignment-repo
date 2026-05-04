@@ -103,6 +103,7 @@ def test_classifier_entity_extraction(gold_classifier_queries, mock_llm):
     """
     Soft signal — not a hard threshold. Reported, not failed on.
     """
+    # from src.classifier import classify  # noqa: ERA001
     matched = 0
     total_with_entities = 0
     for case in gold_classifier_queries:

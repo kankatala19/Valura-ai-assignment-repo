@@ -1,7 +1,4 @@
-# =============================================================================
-# Valura AI — Team Lead Assignment — Core Dependencies
-# =============================================================================
-# This is the minimal set we ship. Add what you need; justify additions in your README.
+
 
 # --- Web framework + streaming ---
 fastapi>=0.111.0
