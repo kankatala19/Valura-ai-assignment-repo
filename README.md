@@ -272,5 +272,5 @@ APP_ENV=development
 
 ## 🎥 Submission Video
 
-(ADD YOUR VIDEO LINK HERE)
+https://www.loom.com/share/08f4ef31606f49e18319a05b3df4397b
 
